@@ -1,0 +1,681 @@
+{
+  "dry_run": false,
+  "file_manifest_summary": {
+    "excel_file_count": 10,
+    "financial_report_count": 5
+  },
+  "latest_financial_report": {
+    "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+    "report_year": 2026,
+    "report_month": 5,
+    "version_text": "v0.2"
+  },
+  "row_counts": {
+    "pbi_raw.file_manifest": 10,
+    "pbi_stg.fact_revenue": 65,
+    "pbi_stg.raw_data_revenue": 156,
+    "pbi_stg.fact_expense": 10337,
+    "pbi_stg.fact_headcount": 560,
+    "pbi_stg.frbi_finance": 10927,
+    "pbi_stg.pnlbbu_finance": 10927,
+    "pbi_stg.data_plan": 29,
+    "pbi_stg.data_y25": 1068,
+    "pbi_stg.data_plan_2026_summary": 12,
+    "pbi_stg.dim_bu": 28,
+    "pbi_stg.dim_center": 4,
+    "pbi_stg.dim_frbi_mapping": 51,
+    "pbi_stg.dim_pnlbbu_mapping": 69,
+    "pbi_stg.access_code": 13,
+    "pbi_stg.access_map": 40
+  },
+  "totals": {
+    "revenue": 88886.0,
+    "phat_sinh_no": 102934043143.0,
+    "phat_sinh_co": 3244222371.0,
+    "mm": 687.0
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "actual_column_mappings": [
+    {
+      "file_name": "Financial report YTD 2026.01 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "ngay_hach_toan",
+      "actual_column": "Ngày hạch toán"
+    },
+    {
+      "file_name": "Financial report YTD 2026.01 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "dien_giai",
+      "actual_column": "Diễn giải (SVC)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.01 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_no",
+      "actual_column": "Phát sinh Nợ.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.01 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_co",
+      "actual_column": "Phát sinh Có.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.01 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "bu",
+      "actual_column": "BU"
+    },
+    {
+      "file_name": "Financial report YTD 2026.01 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_center",
+      "actual_column": "Cost center"
+    },
+    {
+      "file_name": "Financial report YTD 2026.01 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_items",
+      "actual_column": "Cost items"
+    },
+    {
+      "file_name": "Financial report YTD 2026.02 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "ngay_hach_toan",
+      "actual_column": "Ngày hạch toán"
+    },
+    {
+      "file_name": "Financial report YTD 2026.02 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "dien_giai",
+      "actual_column": "Diễn giải (SVC)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.02 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_no",
+      "actual_column": "Phát sinh Nợ.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.02 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_co",
+      "actual_column": "Phát sinh Có.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.02 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "bu",
+      "actual_column": "BU"
+    },
+    {
+      "file_name": "Financial report YTD 2026.02 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_center",
+      "actual_column": "Cost center"
+    },
+    {
+      "file_name": "Financial report YTD 2026.02 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_items",
+      "actual_column": "Cost items"
+    },
+    {
+      "file_name": "Financial report YTD 2026.03 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "ngay_hach_toan",
+      "actual_column": "Ngày hạch toán"
+    },
+    {
+      "file_name": "Financial report YTD 2026.03 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "dien_giai",
+      "actual_column": "Diễn giải (SVC)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.03 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_no",
+      "actual_column": "Phát sinh Nợ.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.03 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_co",
+      "actual_column": "Phát sinh Có.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.03 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "bu",
+      "actual_column": "BU"
+    },
+    {
+      "file_name": "Financial report YTD 2026.03 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_center",
+      "actual_column": "Cost center"
+    },
+    {
+      "file_name": "Financial report YTD 2026.03 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_items",
+      "actual_column": "Cost items"
+    },
+    {
+      "file_name": "Financial report YTD 2026.04 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "ngay_hach_toan",
+      "actual_column": "Ngày hạch toán"
+    },
+    {
+      "file_name": "Financial report YTD 2026.04 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "dien_giai",
+      "actual_column": "Diễn giải (SVC)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.04 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_no",
+      "actual_column": "Phát sinh Nợ.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.04 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_co",
+      "actual_column": "Phát sinh Có.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.04 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "bu",
+      "actual_column": "BU"
+    },
+    {
+      "file_name": "Financial report YTD 2026.04 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_center",
+      "actual_column": "Cost center"
+    },
+    {
+      "file_name": "Financial report YTD 2026.04 v1.1.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_items",
+      "actual_column": "Cost items"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "ngay_hach_toan",
+      "actual_column": "Ngày hạch toán"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "dien_giai",
+      "actual_column": "Diễn giải (SVC)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_no",
+      "actual_column": "Phát sinh Nợ.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "phat_sinh_co",
+      "actual_column": "Phát sinh Có.1"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "bu",
+      "actual_column": "BU"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_center",
+      "actual_column": "Cost center"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data exp",
+      "target_column": "cost_items",
+      "actual_column": "Cost items"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "y_2026",
+      "actual_column": "Y.2026"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "service",
+      "actual_column": "Service"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "company",
+      "actual_column": "Company"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "khoi",
+      "actual_column": "Khối"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "department",
+      "actual_column": "Department"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "exp_rev_bo_phan",
+      "actual_column": "EXP/REV\n bộ phận"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "pnl_bo_phan_bod_review",
+      "actual_column": "PnL bộ phận\n(BOD review)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "exp_rev_total",
+      "actual_column": "EXP/REV \nTotal"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "exp_m_vnd",
+      "actual_column": "EXP\n (m.VND)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "rev_m_vnd",
+      "actual_column": "REV\n (m.VND)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "pnl_y2025",
+      "actual_column": "PnL \nY2025"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Plan",
+      "target_column": "diff_vs_2024",
+      "actual_column": "Diff\n(vs 2024)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "metric",
+      "actual_column": "SAVVYCOM"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "y2025",
+      "actual_column": "Y2025"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "pnl_actual",
+      "actual_column": "P&L\nActutal"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "pnl_2024",
+      "actual_column": "P&L\n2024"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "plan_y_2025",
+      "actual_column": "Plan Y.2025"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "pnl_plan_worst",
+      "actual_column": "P&L\nPlan (worst)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "pct_exp",
+      "actual_column": "%/Exp"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "pnl_plan_y25_base",
+      "actual_column": "Pnl Plan Y.25\n(Base)"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Jan",
+      "actual_column": "Jan"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Feb",
+      "actual_column": "Feb"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Mar",
+      "actual_column": "Mar"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Apr",
+      "actual_column": "Apr"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "May",
+      "actual_column": "May"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Jun",
+      "actual_column": "Jun"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Jul",
+      "actual_column": "Jul"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Aug",
+      "actual_column": "Aug"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Sep",
+      "actual_column": "Sep"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Oct",
+      "actual_column": "Oct"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Nov",
+      "actual_column": "Nov"
+    },
+    {
+      "file_name": "Financial report YTD 2026.05 v0.2.xlsx",
+      "sheet_name": "Data Y25",
+      "target_column": "Dec",
+      "actual_column": "Dec"
+    },
+    {
+      "file_name": "plan_data_2026.xlsx",
+      "sheet_name": "Plan Data 2026",
+      "target_column": "year",
+      "actual_column": "Year"
+    },
+    {
+      "file_name": "plan_data_2026.xlsx",
+      "sheet_name": "Plan Data 2026",
+      "target_column": "month_no",
+      "actual_column": "Month"
+    },
+    {
+      "file_name": "plan_data_2026.xlsx",
+      "sheet_name": "Plan Data 2026",
+      "target_column": "plan_rev_month",
+      "actual_column": "Plan REV month"
+    },
+    {
+      "file_name": "plan_data_2026.xlsx",
+      "sheet_name": "Plan Data 2026",
+      "target_column": "plan_rev_ytd",
+      "actual_column": "Plan REV YTD"
+    },
+    {
+      "file_name": "plan_data_2026.xlsx",
+      "sheet_name": "Plan Data 2026",
+      "target_column": "plan_pnl_month",
+      "actual_column": "Plan PnL month"
+    },
+    {
+      "file_name": "plan_data_2026.xlsx",
+      "sheet_name": "Plan Data 2026",
+      "target_column": "plan_pnl_ytd",
+      "actual_column": "Plan PnL YTD"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_1",
+      "actual_column": "Level 1"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level1_order",
+      "actual_column": "Level1_Order"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_2",
+      "actual_column": "Level 2"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level2_order",
+      "actual_column": "Level2_Order"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_3",
+      "actual_column": "Level 3"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level3_order",
+      "actual_column": "Level3_Order"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_4",
+      "actual_column": "Level 4"
+    },
+    {
+      "file_name": "FR_Mapping_Ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level4_order",
+      "actual_column": "Level4_Order"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_1",
+      "actual_column": "Level 1"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level1_order",
+      "actual_column": "Level1_Order"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_2",
+      "actual_column": "Level 2"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level2_order",
+      "actual_column": "Level2_Order"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_3",
+      "actual_column": "Level 3"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level3_order",
+      "actual_column": "Level3_Order"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level_4",
+      "actual_column": "Level 4"
+    },
+    {
+      "file_name": "pnl_by_bu_mapping_ordered.xlsx",
+      "sheet_name": "Mapping",
+      "target_column": "level4_order",
+      "actual_column": "Level4_Order"
+    },
+    {
+      "file_name": "AccessCode.xlsx",
+      "sheet_name": "AccessCode",
+      "target_column": "access_code",
+      "actual_column": "AccessCode"
+    },
+    {
+      "file_name": "AccessCode.xlsx",
+      "sheet_name": "AccessCode",
+      "target_column": "is_admin",
+      "actual_column": "isAdmin"
+    },
+    {
+      "file_name": "AccessCode.xlsx",
+      "sheet_name": "AccessCode",
+      "target_column": "is_active",
+      "actual_column": "isActive"
+    },
+    {
+      "file_name": "AccessMap.xlsx",
+      "sheet_name": "AccessMap",
+      "target_column": "access_code",
+      "actual_column": "AccessCode"
+    },
+    {
+      "file_name": "AccessMap.xlsx",
+      "sheet_name": "AccessMap",
+      "target_column": "bu",
+      "actual_column": "BU"
+    },
+    {
+      "file_name": "AccessMap.xlsx",
+      "sheet_name": "AccessMap",
+      "target_column": "page_scope",
+      "actual_column": "PageScope"
+    },
+    {
+      "file_name": "AccessMap.xlsx",
+      "sheet_name": "AccessMap",
+      "target_column": "is_active",
+      "actual_column": "IsActive"
+    }
+  ],
+  "unmatched_join_keys": {
+    "frbi_finance": [],
+    "pnlbbu_finance": [],
+    "frbi_finance_count": 0,
+    "pnlbbu_finance_count": 0,
+    "pnlbbu_finance_before_headcount_fix": [
+      "HC_Delivery",
+      "HC_Sale",
+      "HC_Support"
+    ],
+    "pnlbbu_finance_before_headcount_fix_count": 3
+  },
+  "unmatched_bu": {
+    "values": [],
+    "count": 0
+  },
+  "join_key_debug": {
+    "pnlbbu_headcount_old_logic": "HC_ + first non-empty of Level 2, Level 3",
+    "pnlbbu_headcount_new_logic": "HC_ + deepest populated mapping level: Level 4, else Level 3, else Level 2",
+    "pnlbbu_finance_hc_join_keys": [
+      "HC_Delivery",
+      "HC_Intern",
+      "HC_Sale",
+      "HC_Support"
+    ],
+    "pnlbbu_headcount_mapping_rows": [
+      {
+        "level_1": "Headcount",
+        "level_2": "Total MM",
+        "level_3": "Delivery",
+        "level_4": null,
+        "old_join_key": "HC_Total MM",
+        "join_key": "HC_Delivery"
+      },
+      {
+        "level_1": "Headcount",
+        "level_2": "Total MM",
+        "level_3": "Sale",
+        "level_4": null,
+        "old_join_key": "HC_Total MM",
+        "join_key": "HC_Sale"
+      },
+      {
+        "level_1": "Headcount",
+        "level_2": "Total MM",
+        "level_3": "Support",
+        "level_4": null,
+        "old_join_key": "HC_Total MM",
+        "join_key": "HC_Support"
+      },
+      {
+        "level_1": "Headcount",
+        "level_2": "Intern",
+        "level_3": "Intern",
+        "level_4": null,
+        "old_join_key": "HC_Intern",
+        "join_key": "HC_Intern"
+      }
+    ]
+  },
+  "db_validation": {
+    "staging_tables": 15,
+    "pbi_views": 19
+  }
+}

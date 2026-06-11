@@ -1,0 +1,329 @@
+{
+  "status": "db_load_validation_complete",
+  "generated_at": "2026-06-11T09:43:29.224275+00:00",
+  "docker": {
+    "daemon_running": true,
+    "container_name": "pbi-postgres-test",
+    "postgres_ready": true
+  },
+  "env": {
+    "env_file_present": true,
+    "required_variables_present": true,
+    "password_printed": false
+  },
+  "migrations": {
+    "applied": true,
+    "files": [
+      "db/migrations/001_create_schemas.sql",
+      "db/migrations/002_create_staging_tables.sql",
+      "db/migrations/003_create_pbi_views.sql",
+      "db/migrations/004_create_indexes.sql"
+    ],
+    "note": "003 drops and recreates views only to repair any previous mojibake aliases; no table/schema drops."
+  },
+  "load": {
+    "executed": true,
+    "command": "python scripts/load_powerbi_stg.py --input-dir Data --mode full-refresh --output-dir reports --apply-ddl"
+  },
+  "db_validation": {
+    "schema_validation_sql_executed": true,
+    "staging_row_counts": {
+      "pbi_raw.file_manifest": 10,
+      "pbi_stg.fact_revenue": 65,
+      "pbi_stg.raw_data_revenue": 156,
+      "pbi_stg.fact_expense": 10337,
+      "pbi_stg.fact_headcount": 560,
+      "pbi_stg.frbi_finance": 10927,
+      "pbi_stg.pnlbbu_finance": 10927,
+      "pbi_stg.data_plan": 29,
+      "pbi_stg.data_y25": 1068,
+      "pbi_stg.data_plan_2026_summary": 12,
+      "pbi_stg.dim_bu": 28,
+      "pbi_stg.dim_center": 4,
+      "pbi_stg.dim_frbi_mapping": 51,
+      "pbi_stg.dim_pnlbbu_mapping": 69,
+      "pbi_stg.access_code": 13,
+      "pbi_stg.access_map": 40
+    },
+    "view_row_counts": {
+      "Fact_Revenue": 65,
+      "Fact_Expense": 10337,
+      "Fact_Headcount": 560,
+      "FRBI_Finance": 10927,
+      "PnLBBU_Finance": 10927,
+      "Dim_BU": 28,
+      "Dim_FRBI_Mapping": 51,
+      "Dim_PnLBBU_Mapping": 69,
+      "AccessCode": 13,
+      "AccessMap": 40,
+      "Data_Plan": 29,
+      "Data_Y25": 1068,
+      "Data_Plan_2026_Summary": 12,
+      "Dim_Date": 27029,
+      "PnLBBUD Columns": 16,
+      "Dim_BU_Extended": 29,
+      "AccessMap_PNL_BU_DETAIL": 38
+    },
+    "totals": {
+      "fact_revenue_revenue": 88886.0,
+      "fact_expense_debit": 102934043143.0,
+      "fact_expense_credit": 3244222371.0,
+      "fact_headcount_mm": 687.0,
+      "frbi_finance_revenue": 49541.0,
+      "pnlbbu_finance_revenue": 49541.0
+    },
+    "join_key_validation": {
+      "frbi_null_count": 0,
+      "pnlbbu_null_count": 0,
+      "frbi_unmatched": [],
+      "pnlbbu_unmatched": [],
+      "frbi_unmatched_count": 0,
+      "pnlbbu_unmatched_count": 0
+    },
+    "unmatched_bu": {
+      "count": 0,
+      "values": []
+    },
+    "column_validation_pass": true,
+    "column_validation": {
+      "Fact_Revenue": {
+        "pass": true,
+        "expected": [
+          "Source.Name",
+          "BU",
+          "Month",
+          "Month Name",
+          "Revenue",
+          "Report Date",
+          "Report Year",
+          "Report Month",
+          "Revenue Block"
+        ],
+        "actual": [
+          "Source.Name",
+          "BU",
+          "Month",
+          "Month Name",
+          "Revenue",
+          "Report Date",
+          "Report Year",
+          "Report Month",
+          "Revenue Block"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "Fact_Expense": {
+        "pass": true,
+        "expected": [
+          "Source.Name",
+          "Ngày hạch toán",
+          "Diễn giải",
+          "Phát sinh Nợ",
+          "Phát sinh Có",
+          "BU",
+          "Cost center",
+          "Cost items",
+          "Report Date",
+          "Report Year",
+          "Report Month"
+        ],
+        "actual": [
+          "Source.Name",
+          "Ngày hạch toán",
+          "Diễn giải",
+          "Phát sinh Nợ",
+          "Phát sinh Có",
+          "BU",
+          "Cost center",
+          "Cost items",
+          "Report Date",
+          "Report Year",
+          "Report Month"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "Fact_Headcount": {
+        "pass": true,
+        "expected": [
+          "Source.Name",
+          "Cost center",
+          "BU",
+          "MM",
+          "Report Year",
+          "Report Month",
+          "Report Date",
+          "Center Order"
+        ],
+        "actual": [
+          "Source.Name",
+          "Cost center",
+          "BU",
+          "MM",
+          "Report Year",
+          "Report Month",
+          "Report Date",
+          "Center Order"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "FRBI_Finance": {
+        "pass": true,
+        "expected": [
+          "BU",
+          "Revenue",
+          "Phát sinh Nợ",
+          "Phát sinh Có",
+          "MM",
+          "Report Date",
+          "join_key"
+        ],
+        "actual": [
+          "BU",
+          "Revenue",
+          "Phát sinh Nợ",
+          "Phát sinh Có",
+          "MM",
+          "Report Date",
+          "join_key"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "PnLBBU_Finance": {
+        "pass": true,
+        "expected": [
+          "BU",
+          "Revenue",
+          "Phát sinh Nợ",
+          "Phát sinh Có",
+          "MM",
+          "Report Date",
+          "join_key"
+        ],
+        "actual": [
+          "BU",
+          "Revenue",
+          "Phát sinh Nợ",
+          "Phát sinh Có",
+          "MM",
+          "Report Date",
+          "join_key"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "Dim_BU": {
+        "pass": true,
+        "expected": [
+          "BU",
+          "Center",
+          "BU Order",
+          "Khối",
+          "Center (for PnL Cal)",
+          "BU_Key"
+        ],
+        "actual": [
+          "BU",
+          "Center",
+          "BU Order",
+          "Khối",
+          "Center (for PnL Cal)",
+          "BU_Key"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "AccessCode": {
+        "pass": true,
+        "expected": [
+          "AccessCode",
+          "IsAdmin",
+          "IsActive"
+        ],
+        "actual": [
+          "AccessCode",
+          "IsAdmin",
+          "IsActive"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "AccessMap": {
+        "pass": true,
+        "expected": [
+          "AccessCode",
+          "BU",
+          "PageScope",
+          "IsActive"
+        ],
+        "actual": [
+          "AccessCode",
+          "BU",
+          "PageScope",
+          "IsActive"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "Dim_FRBI_Mapping": {
+        "pass": true,
+        "expected": [
+          "Level 1",
+          "Level 2",
+          "Level 3",
+          "Level 4",
+          "Level1_Order",
+          "Level2_Order",
+          "Level3_Order",
+          "Level4_Order",
+          "join_key"
+        ],
+        "actual": [
+          "Level 1",
+          "Level 2",
+          "Level 3",
+          "Level 4",
+          "Level1_Order",
+          "Level2_Order",
+          "Level3_Order",
+          "Level4_Order",
+          "join_key"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "Dim_PnLBBU_Mapping": {
+        "pass": true,
+        "expected": [
+          "Level 1",
+          "Level 2",
+          "Level 3",
+          "Level 4",
+          "Level1_Order",
+          "Level2_Order",
+          "Level3_Order",
+          "Level4_Order",
+          "join_key"
+        ],
+        "actual": [
+          "Level 1",
+          "Level 2",
+          "Level 3",
+          "Level 4",
+          "Level1_Order",
+          "Level2_Order",
+          "Level3_Order",
+          "Level4_Order",
+          "join_key"
+        ],
+        "missing": [],
+        "unexpected": []
+      }
+    }
+  },
+  "ready_for_power_bi_test_source": true,
+  "warnings": []
+}

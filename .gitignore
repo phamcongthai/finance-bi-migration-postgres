@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+# Local PostgreSQL artifacts
+pgdata/
+postgres-data/
+*.pid
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
